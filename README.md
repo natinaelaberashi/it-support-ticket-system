@@ -2,6 +2,10 @@
 
 A portfolio project demonstrating **SQL-based transaction analysis, KPI monitoring, failure-pattern investigation, and operational reporting** using synthetic data.
 
+## Recruiter quick guide
+
+Start with [the SQL queries](sql/analysis.sql), then read [the example findings](insights.md) and inspect [the synthetic dataset](data/transactions.csv). The repository name is retained for compatibility with existing links.
+
 ## Business Scenario
 
 An operations team needs to understand transaction volume, approval/decline behavior, failure concentration, and operational patterns.
